@@ -2,7 +2,6 @@
 
 This framework-agnostic package provides essential utilities for building applications on the **Azuro Protocol**.
 
-
 ## Installation
 
 ```
@@ -18,4 +17,4 @@ graphql-tag@^2.12.6
 viem@^2.30.4
 ```
 
-Package information can be found in our [Doc](https://gem.azuro.org/hub/apps/toolkit/overview)
+Package information can be found in our [Doc](https://gem.chainfeedon.com/hub/apps/toolkit/overview)
